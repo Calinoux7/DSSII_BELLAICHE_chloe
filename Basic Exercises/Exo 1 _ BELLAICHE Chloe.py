@@ -7,6 +7,8 @@ Ceci est un script temporaire.
 
 # INTRO & BASIC SYNTAX
 
+# new comment
+
 
 #%% 1 - Ages 
 
